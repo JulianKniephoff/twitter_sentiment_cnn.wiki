@@ -6,6 +6,8 @@ Despite this being python, there are some dependencies to system packages that c
 
 - `libhdf5-dev`
 
+Also note that this package depends on `Cython` because installing `h5py` without it did not work.
+
 ## For `theano`
 
 - `libopenblas-dev`
